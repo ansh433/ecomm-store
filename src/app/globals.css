@@ -223,7 +223,7 @@ address {
   align-content: start;
   gap: 0;
   border-bottom: 0;
-  overflow: hidden;
+  overflow: visible;
   padding: clamp(18px, 2.5vw, 44px) var(--gutter) clamp(30px, 4vw, 62px);
 }
 
@@ -256,14 +256,15 @@ address {
   right: 0;
   bottom: clamp(5px, 0.9vw, 18px);
   display: grid;
-  width: clamp(32px, 3vw, 56px);
-  height: clamp(32px, 3vw, 56px);
+  width: clamp(28px, 2.5vw, 46px);
+  height: clamp(28px, 2.5vw, 46px);
   place-items: center;
-  border: clamp(3px, 0.28vw, 5px) solid var(--line);
+  border: clamp(2px, 0.22vw, 4px) solid var(--line);
   border-radius: 999px;
-  font-size: clamp(1.25rem, 1.7vw, 2rem);
+  font-size: clamp(1.05rem, 1.42vw, 1.7rem);
   font-weight: 800;
   line-height: 1;
+  transform: translateX(52%);
 }
 
 .drop-hero__notes {
